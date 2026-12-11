@@ -157,6 +157,26 @@ h1 small {
     color: #006000
 }
 
+.yellowoval {
+    border-color: yellow;
+    color: darkgoldenrod
+}
+
+.purpleoval {
+    border-color: blueviolet;
+    color: rebeccapurple
+}
+
+.blueoval {
+    border-color: blue;
+    color: navy
+}
+
+.brownoval {
+    border-color: saddlebrown;
+    color: sienna
+}
+
 .lead {
     font-size: 17px;
     font-weight: bold;
