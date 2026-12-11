@@ -66,6 +66,10 @@ body {
     line-height: 1.25
 }
 
+.links a:hover {
+    text-decoration: underline;
+}
+
 .links a:first-child {
     color: green
 }
@@ -197,8 +201,7 @@ h1 small {
     color: #c00
 }
 
-.yellow,
-.green {
+.box {
     max-width: 470px;
     margin: 4px auto;
     padding: 8px;
@@ -206,14 +209,54 @@ h1 small {
     font-weight: bold
 }
 
-.yellow {
-    background: #fff76a;
-    color: #c00
+.boxyellow {
+    background: yellow;
+    color: #c00;
 }
 
-.green {
+.boxgreen {
     background: #b4ff00;
-    color: #e00000
+    color: #e00000;
+}
+
+.boxisrael {
+    background: whitesmoke;
+    color: blue;
+}
+
+.boxlight {
+    color: #c00;
+    background: #fff9a0;
+}
+
+.box a {
+    text-decoration: none;
+}
+
+.boxyellow a {
+    color: #c00;
+}
+
+.boxgreen a {
+    color: #e00000;
+}
+
+.boxisrael a {
+    color: blue;
+}
+
+.boxlight a {
+    color: #c00;
+}
+
+.box a:hover {
+    background: #fff9a0;
+    text-decoration: underline;
+    font-weight: bolder;
+}
+
+.box small {
+    font-weight: normal;
 }
 
 .info {
@@ -257,6 +300,16 @@ footer {
     margin: 30px auto;
     color: #a00;
     font-weight: bold
+}
+
+ol li::marker {
+    color: green;
+    font-style: italic;
+}
+
+h2 {
+    color: #d00;
+    text-decoration: underline wavy;
 }
 
 @media(max-width:700px) {
