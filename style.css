@@ -81,7 +81,8 @@ body {
     text-align: center;
     padding: 0 20px 50px;
     overflow: hidden;
-    background: radial-gradient(ellipse at 52% 45%, #fff 0%, #fffbd1 25%, #fff13b 60%, #ffda00 100%)
+    background: radial-gradient(ellipse at 52% 45%, #fff 0%, #fffbd1 25%, #fff13b 60%, #ffda00 100%);
+    background-attachment: fixed;
 }
 
 .main:before {
@@ -92,7 +93,7 @@ body {
     bottom: 0;
     width: clamp(42px, 8vw, 138px);
     background: linear-gradient(90deg, #ff36e8, #743bff, #176cff, #00d7ff, #00e83c, #fff000, #ff7b00);
-    box-shadow: 0 0 22px 10px #ffffff99
+    box-shadow: 0 0 22px 10px #ffffff99;
 }
 
 .main:after {
@@ -100,7 +101,8 @@ body {
     position: absolute;
     inset: 0;
     pointer-events: none;
-    background: repeating-conic-gradient(from 2deg at 52% 48%, #ffffff66 0deg 7deg, transparent 8deg 18deg)
+    background: repeating-conic-gradient(from 2deg at 52% 48%, #ffffff66 0deg 7deg, transparent 8deg 18deg);
+    background-attachment: fixed;
 }
 
 .content {
@@ -201,6 +203,11 @@ h1 small {
     box-shadow: 0 0 0 2px white
 }
 
+.book div {
+    color: #d00;
+    margin: 0;
+}
+
 .book h2 {
     color: #d00;
     margin: 0;
@@ -280,7 +287,7 @@ h1 small {
 }
 
 .info {
-    max-width: 590px;
+    max-width: 550px;
     margin: 15px auto;
     background: #fff9a0;
     border: 2px solid #e5b900;
@@ -301,7 +308,14 @@ h1 small {
 .photo {
     background: white;
     border: 5px ridge #e4b900;
-    padding: 6px
+    padding: 6px;
+    max-width: 550px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.photovert {
+    max-width: 400px !important;
 }
 
 .photo img {
