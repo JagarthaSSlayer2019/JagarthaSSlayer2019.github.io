@@ -216,7 +216,7 @@ h1 small {
 
 .pink {
     font-size: 19px;
-    color: #c0008b;
+    color: #c0008b !important;
     font-weight: bold
 }
 
